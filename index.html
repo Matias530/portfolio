@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./styles/styles.css">
+    <link rel="stylesheet" href="./src/output.css">
+    <script defer src="https://kit.fontawesome.com/4316d21da9.js" crossorigin="anonymous"></script>
+</head>
+
+
+<body class="bg-linear-0 from-slate-800 to-slate-950 h-auto">
+
+
+    <header class="bg-slate-950 h-1/6 p-3.5 z-50 md:sticky md:top-0">
+        <nav class="flex flex-wrap justify-around h-full flex-col gap-3 md:flex-row md:gap-0">
+            <div class="flex justify-center items-center">
+                <img class="w-17 h-17" src="img/logo.jpg" alt="Logo">
+            </div>
+
+            <div class="flex flex-col justify-center md:w-7/12">
+                <ul class="flex flex-col justify-center items-center gap-2 md:flex-row md:justify-around md:items-center md:gap-0">
+                    <li><a class="text-amber-100" href="#about-me">Sobre mí</a></li>
+                    <li><a class="text-amber-100" href="#skills">Habilidades</a></li>
+                    <li><a class="text-amber-100" href="#education">Educación</a></li>
+                    <li><a class="text-amber-100" href="#projects">Proyectos</a></li>
+                    <li><a class="text-amber-100" href="#contact">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="about-me" class="flex justify-center m-5">
+            <div class="flex flex-wrap justify-center h-6/12">
+                <div class="flex flex-wrap flex-col justify-center gap-3 w-full md:w-6/12">
+                    <h3 class="text-amber-300 text-2xl">Desarrollador Fullstack</h3>
+                    <div class="flex flex-wrap flex-col justify-center gap-8">
+                        <h2 class="text-white text-6xl">Hola, soy Matías</h2>
+                        <p class="text-gray-300 text-2xl whitespace-normal wrap-break-word">Estudiante de la Tecnicatura en Programación (UTN) con sólida base
+                            técnica en el desarrollo de aplicaciones web escalables utilizando el stack
+                            Angular y NestJS. Enfocado en la creación de interfaces de usuario
+                            dinámicas y arquitecturas de backend robustas. Capacidad demostrada
+                            para resolver problemas complejos a través de proyectos académicos
+                            integrales, trabajando bajo metodologías ágiles (Scrum) y priorizando la
+                            limpieza del código y la eficiencia del sistema.
+                        </p>
+                    </div>
+                </div>
+    
+                <div class="inline-block overflow-hidden w-full md:size-96">
+                    <img class="size-96 object-cover mask-radial-at-center mask-radial-from-50% mask-radial-to-70%" src="img/logo.jpg">
+                </div>
+
+            </div>
+        </section>
+    
+        <section id="skills" class="flex flex-col m-10">
+
+            <h3 class="text-blue-400 text-center text-3xl m-10">Tecnologias</h3>
+
+            <div class="flex flex-wrap gap-5 justify-around">
+
+                <div>
+                    <img class="w-16 h-16" src="img/tecs/Angular_logo.png" alt="Angular logo">
+                </div>
+
+                <div>
+                    <img class="w-16 h-16" src="img/tecs/nest_logo.svg" alt="Nest logo">
+                </div>
+
+                <div>
+                    <img class="w-16 h-16" src="img/tecs/Typescript_logo.png" alt="Typescript logo">
+                </div>
+
+                <div>
+                    <img class="w-16 h-16" src="img/tecs/Javascript_logo.png" alt="Javascript logo">
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="education">
+
+            <h3 class="text-blue-400 text-center text-3xl m-10">Educación</h3>
+
+            <div class="flex flex-wrap justify-around">
+
+                <div class="h-64">
+                    <div class="flex flex-col flex-wrap gap-3">
+                        <h4 class="text-amber-50 text-xl">Bachiller En Economía y Administración</h4>
+                        <p class="text-amber-50 text-lg">Institulo Grilli Monte Grande <span class="text-sm text-lime-500">2014-2019</span></p>
+                    </div>
+                </div>
+
+                <div class="h-64">
+                    <div class="flex flex-col flex-wrap gap-3">
+                        <h4 class="text-amber-50 text-xl">Técnico Universitario En Programación</h4>
+                        <p class="text-amber-50 text-lg">UTN Avellaneda <span class="text-sm text-lime-500">2024-2026</span></p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section id="projects">
+
+            <h3 class="text-blue-400 text-center text-3xl m-10">Proyectos</h3>
+
+            <div class="flex flex-wrap justify-around gap-3 ml-2 mr-2">
+
+                <div class="flex flex-col flex-wrap h-96 w-96 p-5 bg-blue-900 rounded-md">
+
+                    <div>
+                        <img class="w-full h-48" src="img/projects/portada_pokemon.jpg" alt="Portada Pokemon">
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-amber-50 text-xl">Juego Adivinar Al Pokemon</h4>
+                        <p class="text-amber-50 text-lg"></p>
+
+                        <div class="flex flex-wrap justify-around m-5">
+                            <a class="rounded-full flex justify-center items-center size-16 bg-black hover:bg-gray-900" href="https://github.com/Matias530/JuegoAdivinarPokemon.git" target="_blank">
+                                <i class="fa-brands fa-github text-white"></i>
+                            </a>
+                            
+                            <a class="rounded-full flex justify-center items-center size-16 bg-white hover:bg-gray-300" href="https://youtu.be/YIOsAvU7DY0" target="_blank">
+                                <i class="fa-brands fa-youtube text-red-600"></i>
+                            </a>
+                        </div>
+
+                        <!--
+                        <div class="flex justify-around">
+                            <div class="bg-blue-500 rounded-full mt-5 w-24 hover:bg-blue-400 hover:cursor-pointer">
+                                <a href="" target="_blank" class="text-amber-50 text-center block w-full h-full p-2">Ver mas</a>
+                            </div>
+                        </div>
+                        -->
+                    </div>
+                </div>
+
+                <div class="flex flex-col flex-wrap h-96 w-96 p-5 bg-blue-900 rounded-md">
+
+                    <div>
+                        <img class="w-full h-48" src="img/projects/portada_pokemon.jpg" alt="Portada Pokemon">
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-amber-50 text-xl">Sala de juegos</h4>
+                        <p class="text-amber-50 text-lg"></p>
+
+                        <div class="flex flex-wrap justify-around m-5">
+                            <a class="rounded-full flex justify-center items-center size-16 bg-black hover:bg-gray-900" href="https://github.com/Matias530/sala-de-juegos.git" target="_blank">
+                                <i class="fa-brands fa-github text-white"></i>
+                            </a>
+                            
+                            <a class="rounded-full flex justify-center items-center size-16 bg-black hover:bg-gray-900" href="https://sala-de-juegos-one.vercel.app/" target="_blank">
+                                <i class="fa-solid fa-globe text-white"></i>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="flex flex-col flex-wrap h-96 w-96 p-5 bg-blue-900 rounded-md">
+
+                    <div>
+                        <img class="w-full h-48" src="img/projects/portada_pokemon.jpg" alt="Portada Pokemon">
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-amber-50 text-xl">SociaLink</h4>
+                        <p class="text-amber-50 text-lg"></p>
+
+                        <div class="flex flex-wrap justify-around m-5">
+                            <a class="rounded-full flex justify-center items-center size-16 bg-black hover:bg-gray-900" href="https://github.com/Matias530/red-social-frontend.git" target="_blank">
+                                <i class="fa-brands fa-github text-white"></i>
+                            </a>
+                            
+                            <a class="rounded-full flex justify-center items-center size-16 bg-black hover:bg-gray-900" href="https://red-social-frontend-pi.vercel.app/" target="_blank">
+                                <i class="fa-solid fa-globe text-white"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="contact">
+
+            <h3 class="text-blue-400 text-center text-3xl m-10">Contacto</h3>
+
+
+            <div class="flex flex-wrap justify-around items-center gap-3">
+
+                <div class="bg-white w-56 flex justify-center items-center rounded-full cursor-pointer hover:bg-gray-200">
+                    <a href="mailto:matiasezequiel02@gmail.com" class="flex justify-center items-center size-full p-2"><i class="fa-solid fa-envelope"></i> Enviame un Mail</a>
+                </div>
+
+                <div class="bg-white w-56 flex justify-center items-center rounded-full cursor-pointer hover:bg-gray-200">
+                    <a href="https://www.linkedin.com/in/matias-rodriguez-developer" target="_blank" class="flex justify-center items-center size-full p-2"><i class="fa-brands fa-linkedin text-blue-700"></i> LinkedIn</a>
+                </div>
+
+                <div class="bg-green-500 w-56 flex justify-center items-center rounded-full cursor-pointer hover:bg-green-400">
+                    <a href="https://wa.me/5491169768456" target="_blank" class="flex justify-center items-center size-full p-2 text-white"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <footer>
+
+    </footer>
+
+</body>
+
+</html>
